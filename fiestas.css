@@ -29,6 +29,7 @@
   background: linear-gradient(120deg, #ffc247 0%, #ff9a3d 52%, #f4672b 100%);
   display: grid; grid-template-columns: 1.25fr 1fr; gap: 2.5rem; align-items: center; }
 .promo-caja h2 { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: clamp(2.1rem, 5vw, 3.4rem); line-height: 1.02; color: #24110a; }
+.promo-nombre { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.25rem; margin-bottom: .5rem; }
 .promo-caja .bajada { margin-top: 1rem; font-size: 1.1rem; line-height: 1.6; font-weight: 600; }
 .promo-caja ul { list-style: none; background: rgba(255,255,255,.32); border-radius: 16px; padding: 1.4rem 1.6rem; }
 .promo-caja li { font-family: 'Montserrat', sans-serif; font-weight: 700; padding: .5rem 0; }
