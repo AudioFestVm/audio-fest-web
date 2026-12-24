@@ -1,0 +1,46 @@
+/* ═══ FIESTAS Y PROMO VERANO 2027 (solo index.html) ═══
+   Se ocultan solas por fecha desde fiestas.js */
+.fuera-de-fecha { display: none !important; }
+
+/* Guirnalda de luces bajo el menú */
+.guirnalda { position: absolute; top: 0; left: 0; width: 100%; height: 46px; z-index: 2; pointer-events: none; overflow: hidden; }
+.guirnalda svg { position: absolute; top: 0; left: 0; height: 46px; }
+.foco { animation: titilar 2.4s ease-in-out infinite; }
+.foco:nth-of-type(3n) { animation-delay: .8s; }
+.foco:nth-of-type(3n+1) { animation-delay: 1.6s; }
+@keyframes titilar { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+
+/* Gorro sobre el logo */
+.logo-fiestas { position: relative; display: inline-block; }
+.logo-fiestas .hero-logo { display: block; }
+.gorro { position: absolute; width: 58px; left: 56px; top: -30px; transform: rotate(-8deg); z-index: 1; }
+#nieveCanvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
+
+/* Saludo */
+#saludo { background: linear-gradient(180deg, #7d1a1f 0%, #5a1016 100%); padding: 4rem 2rem; text-align: center; }
+#saludo h2 { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: clamp(1.8rem, 4.5vw, 3rem); line-height: 1.15; color: #fff; }
+#saludo h2 span { color: #ffd27a; }
+#saludo p { max-width: 620px; margin: 1.2rem auto 0; font-size: 1.08rem; line-height: 1.75; color: #f8e3dd; }
+#saludo .firma { font-family: 'Montserrat', sans-serif; font-weight: 700; color: #ffd27a; margin-top: 1rem; }
+
+/* Promo verano */
+#promo { background: var(--negro); padding: 4.5rem 2rem; }
+.promo-caja { max-width: 1000px; margin: 0 auto; border-radius: 24px; padding: 3rem; color: #24110a;
+  background: linear-gradient(120deg, #ffc247 0%, #ff9a3d 52%, #f4672b 100%);
+  display: grid; grid-template-columns: 1.25fr 1fr; gap: 2.5rem; align-items: center; }
+.promo-caja h2 { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: clamp(2.1rem, 5vw, 3.4rem); line-height: 1.02; color: #24110a; }
+.promo-caja .bajada { margin-top: 1rem; font-size: 1.1rem; line-height: 1.6; font-weight: 600; }
+.promo-caja ul { list-style: none; background: rgba(255,255,255,.32); border-radius: 16px; padding: 1.4rem 1.6rem; }
+.promo-caja li { font-family: 'Montserrat', sans-serif; font-weight: 700; padding: .5rem 0; }
+.promo-btns { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+.promo-btns .btn { padding: .85rem 1.5rem; }
+.btn-oscuro { background: #24110a; color: #fff; }
+.btn-oscuro:hover { background: #000; transform: translateY(-2px); }
+.btn-borde { border-color: #24110a; color: #24110a; }
+.btn-borde:hover { background: #24110a; color: #fff; }
+
+@media (max-width: 768px) {
+  .promo-caja { grid-template-columns: 1fr; padding: 2rem 1.5rem; gap: 1.6rem; }
+  .promo-btns .btn { width: 100%; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { .foco { animation: none; } #nieveCanvas { display: none; } }
