@@ -124,3 +124,21 @@ document.querySelectorAll('[data-hasta]').forEach(el => {
     pausa.addEventListener('click', () => { quiero = !quiero; texto(); quiero ? correr() : video.pause(); });
   }
 }
+
+{ // Contador de visitas (servicio gratuito Abacus): suma una por sesión, no por página
+  const caja = document.querySelector('.visitas');
+  const enVivo = ['audiofestvm.github.io', 'audiofest.com.ar', 'www.audiofest.com.ar'].includes(location.hostname);
+  if (caja && enVivo) {
+    let contada = false;
+    try { contada = !!sessionStorage.getItem('visita'); } catch {}
+    fetch(`https://abacus.jasoncameron.dev/${contada ? 'get' : 'hit'}/audiofestvm/visitas-web`)
+      .then(r => r.ok ? r.json() : Promise.reject(new Error(r.status)))
+      .then(({ value }) => {
+        if (!Number.isFinite(value)) return;
+        try { sessionStorage.setItem('visita', '1'); } catch {}
+        caja.querySelector('b').textContent = value.toLocaleString('es-AR');
+        caja.querySelector('span').textContent = value === 1 ? 'visita' : 'visitas';
+        caja.hidden = false;
+      }).catch(e => console.warn('Contador:', e.message));
+  }
+}
