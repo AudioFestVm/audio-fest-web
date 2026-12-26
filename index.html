@@ -1,225 +1,170 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AudioFest — Audio & Iluminación para Eventos</title>
-<meta name="google-site-verification" content="d9db3b91c1f3fc4f">
-<meta name="description" content="AudioFest — DJ, sonido profesional JBL, iluminación y animación para casamientos, cumpleaños de 15, eventos empresariales y más.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AudioFest | DJ, sonido e iluminación para eventos en Villa Mercedes</title>
+<meta name="description" content="DJ, sonido profesional JBL, iluminación y animación para casamientos, quinceaños, cumpleaños y eventos empresariales en Villa Mercedes, San Luis.">
+<link rel="canonical" href="https://audiofestvm.github.io/audio-fest-web/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="AudioFest — Audio & Iluminación para Eventos">
-<meta property="og:description" content="AudioFest — DJ, sonido profesional JBL, iluminación y animación para casamientos, cumpleaños de 15, eventos empresariales y más.">
+<meta property="og:title" content="AudioFest | DJ, sonido e iluminación para eventos en Villa Mercedes">
+<meta property="og:description" content="DJ, sonido profesional JBL, iluminación y animación para casamientos, quinceaños, cumpleaños y eventos empresariales en Villa Mercedes, San Luis.">
 <meta property="og:url" content="https://audiofestvm.github.io/audio-fest-web/">
 <meta property="og:image" content="https://audiofestvm.github.io/audio-fest-web/compartir.jpg">
 <meta property="og:image:width" content="1640">
 <meta property="og:image:height" content="624">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1a0a30">
 <link rel="icon" href="icono.png">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
-<link rel="stylesheet" href="fiestas.css?v=2">
+<meta name="google-site-verification" content="d9db3b91c1f3fc4f">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "AudioFest", "description": "DJ, sonido profesional JBL, iluminación y animación para casamientos, quinceaños, cumpleaños y eventos empresariales en Villa Mercedes, San Luis.", "url": "https://audiofestvm.github.io/audio-fest-web/", "image": "https://audiofestvm.github.io/audio-fest-web/compartir.jpg", "logo": "https://audiofestvm.github.io/audio-fest-web/icono.png", "telephone": "+54 9 2657 295032", "address": {"@type": "PostalAddress", "addressLocality": "Villa Mercedes", "addressRegion": "San Luis", "addressCountry": "AR"}, "sameAs": ["https://www.facebook.com/AudioFestVM", "https://www.instagram.com/audiofestvm/"]}</script>
+<link rel="preload" as="image" href="img/hero-cabina.webp">
+<link rel="preload" as="font" type="font/woff2" href="fonts/archivo.woff2" crossorigin>
+<link rel="stylesheet" href="sitio.css?v=2">
 </head>
 <body>
 
-<!-- NAV -->
-<nav>
-  <a class="nav-logo" href="index.html"><img src="logo-claro.png" alt="AudioFest"></a>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="index.html">Inicio</a></li>
-    <li><a href="servicios.html">Servicios</a></li>
-    <li><a href="galeria.html">Galería</a></li>
-    <li><a href="videos.html">Videos</a></li>
-    <li><a href="eventos.html">Eventos</a></li>
-    <li><a href="disponibilidad.html">Disponibilidad</a></li>
-    <li><a href="testimonios.html">Testimonios</a></li>
-    <li><a href="quienes-somos.html">Quiénes Somos</a></li>
-  </ul>
-  <div class="nav-toggle" id="navToggle">
-    <span></span><span></span><span></span>
+<header class="menu">
+  <div class="ancho">
+    <a class="marca" href="index.html"><img src="img/logo.webp" width="80" height="56" alt="AudioFest, inicio"><svg class="gorro" data-hasta="2027-01-06" viewBox="0 0 120 100" aria-hidden="true"><path d="M20 78C24 38 48 10 82 14c16 2 25 14 28 30-9-6-17-7-24-4 8 11 13 24 14 38z" fill="#d8262c"/><circle cx="110" cy="50" r="10" fill="#fff"/><rect x="10" y="72" width="100" height="22" rx="11" fill="#fff"/></svg></a>
+    <ul id="secciones">
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="eventos.html">Eventos</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="testimonios.html">Testimonios</a></li>
+      <li><a href="quienes-somos.html">Quiénes somos</a></li>
+    </ul>
+    <a class="btn btn-fuerte" href="disponibilidad.html">Ver fechas</a>
+    <button class="abrir" type="button" aria-label="Menú" aria-expanded="false" aria-controls="secciones"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18M3 12h18M3 18h18"/></svg></button>
   </div>
-</nav>
+</header>
 
 <main>
-<!-- INICIO / HERO -->
-<section id="inicio">
-  <canvas id="notasCanvas" style="position:absolute;inset:0;z-index:1;pointer-events:none;"></canvas>
-  <canvas id="nieveCanvas" data-hasta="2027-01-06" aria-hidden="true"></canvas>
-  <div class="guirnalda" data-hasta="2027-01-06"></div>
-  <div class="hero-content">
-    <div class="logo-fiestas">
-      <img src="logo-claro.png" alt="AudioFest" class="hero-logo">
-      <svg class="gorro" data-hasta="2027-01-06" viewBox="0 0 120 100" aria-hidden="true"><path d="M20 78C24 38 48 10 82 14c16 2 25 14 28 30-9-6-17-7-24-4 8 11 13 24 14 38z" fill="#d8262c"/><path d="M82 14c16 2 25 14 28 30-9-6-17-7-24-4-5-8-11-15-19-20z" fill="#a9181e"/><circle cx="110" cy="50" r="10" fill="#fff"/><rect x="10" y="72" width="100" height="22" rx="11" fill="#fff"/></svg>
+<section class="portada">
+  <img src="img/hero-cabina.webp" alt="Cabina de DJ de AudioFest con luces en un salón de fiestas" fetchpriority="high">
+  <canvas id="haces" aria-hidden="true"></canvas>
+  <canvas id="nieve" data-hasta="2027-01-06" aria-hidden="true"></canvas>
+  <div class="guirnalda" data-hasta="2027-01-06" aria-hidden="true"></div>
+  <div class="ancho">
+    <h1>Tu evento merece el mejor sonido</h1>
+    <p class="intro">DJ profesional, sonido JBL, iluminación y animación para casamientos, quinceaños, cumpleaños y empresas.</p>
+    <div class="botones">
+      <a class="btn btn-fuerte" href="disponibilidad.html">Ver fechas libres</a>
+      <a class="btn btn-linea" href="https://wa.me/5492657295032?text=Hola%20AudioFest%21%20Quiero%20consultar%20por%20un%20evento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-3 .78.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.25-.13-1.460-.72-1.690-.8-.22-.09-.39-.13-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06-1.460-.73-2.420-1.300-3.380-2.950-.26-.44.25-.41.73-1.360.08-.17.04-.31-.02-.44-.06-.12-.55-1.330-.76-1.820-.2-.48-.4-.41-.55-.42h-.47c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.080s.9 2.410 1.020 2.580c.13.16 1.760 2.690 4.270 3.770 1.590.69 2.210.75 3 .63.48-.07 1.470-.6 1.680-1.180.21-.58.21-1.080.14-1.180-.06-.11-.22-.17-.47-.3Z"/></svg>Escribinos por WhatsApp</a>
     </div>
-    <h1 class="hero-title">Tu evento merece<br><span>el mejor sonido</span></h1>
-    <p class="hero-sub">DJ profesional, sonido JBL, iluminación y animación para que cada momento sea inolvidable.</p>
-    <div class="hero-btns">
-      <a href="disponibilidad.html" class="btn btn-primary">Ver Disponibilidad</a>
-      <a href="servicios.html" class="btn btn-outline">Nuestros Servicios</a>
+    <div class="pie-portada">
+      <p>Más de 20 años en Villa Mercedes, San Luis</p>
+      <div class="luces" role="group" aria-label="Color de las luces"><span>Probá las luces</span><div><button type="button" style="--c:#b04dff" data-rgb="176,77,255" data-giro="0" aria-pressed="true" aria-label="Violeta" title="Violeta"></button><button type="button" style="--c:#3f8cff" data-rgb="63,140,255" data-giro="-52" aria-pressed="false" aria-label="Azul" title="Azul"></button><button type="button" style="--c:#2fd07f" data-rgb="47,208,127" data-giro="-125" aria-pressed="false" aria-label="Verde" title="Verde"></button><button type="button" style="--c:#ffae2e" data-rgb="255,174,46" data-giro="118" aria-pressed="false" aria-label="Ámbar" title="Ámbar"></button><button type="button" style="--c:#ff4257" data-rgb="255,66,87" data-giro="72" aria-pressed="false" aria-label="Rojo" title="Rojo"></button></div></div>
     </div>
   </div>
 </section>
 
-<!-- SALUDO DE FIESTAS (se oculta solo después del 6/1/2027) -->
-<section id="saludo" data-hasta="2027-01-06">
-  <div class="fade-up">
-    <h2>Feliz Navidad y<br><span>próspero Año Nuevo</span></h2>
-    <p>Gracias a todos nuestros clientes por dejarnos ser parte de sus fiestas. Les deseamos una Navidad en familia y un 2027 lleno de salud, música y buenos motivos para celebrar.</p>
-    <p class="firma">Sebas y todo AudioFest</p>
+<!-- Saludo de fiestas: se oculta solo después del 6/1/2027 -->
+<section class="saludo" data-hasta="2027-01-06">
+  <div class="ancho">
+    <h2>Feliz Navidad y próspero Año Nuevo</h2>
+    <p>Gracias a todos nuestros clientes por dejarnos ser parte de sus fiestas. Les deseamos una Navidad en familia y un 2027 lleno de salud, música y buenos motivos para celebrar. <strong>Sebas y todo AudioFest</strong></p>
   </div>
 </section>
 
-<!-- PROMO VERANO 2027 (se oculta sola después del 31/3/2027) -->
-<section id="promo" data-hasta="2027-03-31">
-  <div class="promo-caja fade-up">
+<!-- Promo Verano 2027: se oculta sola después del 31/3/2027 -->
+<section class="promo" data-hasta="2027-03-31">
+  <div class="ancho">
+    <div class="cifra" aria-hidden="true">20%</div>
     <div>
-      <p class="promo-nombre">Promo Verano 2027</p>
-      <h2>20% de descuento</h2>
-      <p class="bajada">Para fiestas y eventos de enero, febrero y marzo de 2027. Reservá tu fecha, sujeta a disponibilidad.</p>
-      <div class="promo-btns">
-        <a href="https://wa.me/5492657295032?text=Hola%20AudioFest!%20Quiero%20consultar%20por%20la%20Promo%20Verano%202027%20con%2020%25%20de%20descuento." target="_blank" class="btn btn-oscuro">Quiero la promo</a>
-        <a href="disponibilidad.html" class="btn btn-borde">Ver fechas</a>
-      </div>
+      <h2>Promo Verano 2027: 20% de descuento</h2>
+      <p>Para fiestas y eventos de enero, febrero y marzo de 2027. Reservá tu fecha, sujeta a disponibilidad.</p>
+      <div class="botones"><a class="btn btn-tinta" href="https://wa.me/5492657295032?text=Hola%20AudioFest%21%20Quiero%20consultar%20por%20la%20Promo%20Verano%202027%20con%2020%25%20de%20descuento." target="_blank" rel="noopener">Quiero la promo</a><a class="btn btn-linea" href="disponibilidad.html">Ver fechas</a></div>
     </div>
-    <ul>
-      <li>🔊 Sonido JBL</li>
-      <li>💡 Iluminación</li>
-      <li>🎧 DJ</li>
-      <li>🎤 Animación</li>
-    </ul>
   </div>
 </section>
 
-<!-- CONTADOR ANIMADO -->
-<section id="contador" style="background:linear-gradient(135deg, rgba(244,124,32,0.15) 0%, var(--gris-dark) 50%, rgba(192,57,43,0.1) 100%); padding:4rem 2rem;">
-  <div style="max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2rem;text-align:center;">
-    <div class="fade-up counter-item">
-      <div style="font-family:Montserrat,sans-serif;font-size:3.5rem;font-weight:900;color:var(--naranja);" data-target="20">0</div>
-      <div style="font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:#aaa;font-family:Montserrat,sans-serif;margin-top:.3rem;">Años de Trayectoria</div>
+<section class="franja">
+  <div class="ancho">
+    <div class="cabeza"><h2>Todo lo que suena, brilla y anima tu fiesta</h2></div>
+    <div class="servicios">
+      <article>
+        <img src="img/consola.webp" alt="Consola digital de AudioFest al pie del escenario" loading="lazy">
+        <h3>Sonido JBL</h3>
+        <p>Sistema JBL profesional de alta fidelidad, con frente de escenario y monitores para el elenco.</p>
+      </article>
+      <article>
+        <img src="img/luces.webp" alt="Salón ambientado en azul con haces de luz amarillos" loading="lazy" style="object-position:50% 35%">
+        <h3>Iluminación</h3>
+        <p>Tachos LED, cabezas móviles, luces de pista y ambientación completa del salón.</p>
+      </article>
+      <article>
+        <img src="img/bandeja.webp" alt="Bandeja de DJ y notebook frente a la pista iluminada" loading="lazy" style="object-position:50% 70%">
+        <h3>DJ profesional</h3>
+        <p>Más de 20 años de experiencia. Música para la apertura, el brindis, la pista, el cierre y todo lo que pidas.</p>
+      </article>
+      <article>
+        <img src="img/pista.webp" alt="Invitados bailando bajo haces y destellos de colores" loading="lazy">
+        <h3>Animación y locución</h3>
+        <p>Conducción del evento, presentaciones y sorteos, para que tus invitados disfruten de principio a fin.</p>
+      </article>
     </div>
-    <div class="fade-up counter-item">
-      <div style="font-family:Montserrat,sans-serif;font-size:3.5rem;font-weight:900;color:var(--naranja);" data-target="500">0</div>
-      <div style="font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:#aaa;font-family:Montserrat,sans-serif;margin-top:.3rem;">Eventos Realizados</div>
-    </div>
-    <div class="fade-up counter-item">
-      <div style="font-family:Montserrat,sans-serif;font-size:3.5rem;font-weight:900;color:var(--naranja);" data-target="1000">0</div>
-      <div style="font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:#aaa;font-family:Montserrat,sans-serif;margin-top:.3rem;">Clientes Felices</div>
-    </div>
-    <div class="fade-up counter-item">
-      <div style="font-family:Montserrat,sans-serif;font-size:3.5rem;font-weight:900;color:var(--naranja);" data-target="5">0</div>
-      <div style="font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:#aaa;font-family:Montserrat,sans-serif;margin-top:.3rem;">Estrellas de Calidad</div>
-    </div>
+    <div class="numeros"><p><b>+20</b>años de trayectoria</p><p><b>+500</b>eventos realizados</p><p><b>+1000</b>clientes</p></div>
+  </div>
+</section>
+
+<section class="en-vivo">
+  <video src="img/pista.mp4" poster="img/pista-video.jpg" muted loop playsinline preload="none" aria-label="Pistas de baile en fiestas de AudioFest, sin sonido"></video>
+  <div class="ancho"><h2>Así se vive la pista</h2><div class="botones"><a class="btn btn-linea" href="videos.html">Ver videos con sonido</a><button class="btn btn-linea pausa" type="button">Pausar video</button></div></div>
+</section>
+
+<!-- Aparece solo si Google Calendar responde -->
+<section class="franja alta" hidden>
+  <div class="ancho">
+    <div class="cabeza"><div><h2>Próximos sábados libres</h2><p class="intro">Salen de nuestra agenda. Tocá una fecha y consultala por WhatsApp.</p></div><a class="enlace" href="disponibilidad.html">Ver el calendario completo</a></div>
+    <ul class="sabados"></ul>
+  </div>
+</section>
+
+<section class="franja">
+  <div class="ancho">
+    <div class="cabeza"><h2>¿Qué festejás?</h2><a class="enlace" href="eventos.html">Ver todos los eventos</a></div>
+    <div class="eventos"><a href="https://wa.me/5492657295032?text=Hola%20AudioFest%21%20Quiero%20consultar%20por%20una%20fiesta%20de%2015." target="_blank" rel="noopener"><img src="img/quince-salon.webp" alt="" loading="lazy" style="object-position:22% 50%"><span><h3>Quinceaños</h3><small>Consultar por WhatsApp</small></span></a><a href="https://wa.me/5492657295032?text=Hola%20AudioFest%21%20Quiero%20consultar%20por%20un%20casamiento." target="_blank" rel="noopener"><img src="img/salon-gala.webp" alt="" loading="lazy" style="object-position:72% 50%"><span><h3>Casamientos</h3><small>Consultar por WhatsApp</small></span></a><a href="https://wa.me/5492657295032?text=Hola%20AudioFest%21%20Quiero%20consultar%20por%20un%20evento%20empresarial." target="_blank" rel="noopener"><img src="img/cena.webp" alt="" loading="lazy" style="object-position:46% 50%"><span><h3>Eventos empresariales</h3><small>Consultar por WhatsApp</small></span></a></div>
+  </div>
+</section>
+
+<section class="franja alta">
+  <div class="ancho">
+    <div class="cabeza"><h2>Lo que dicen los clientes</h2><a class="enlace" href="testimonios.html">Ver más opiniones</a></div>
+    <div class="citas"><figure><blockquote>¡Genio Seba! Muchas gracias por la buena onda. ¡Pasamos una noche espectacular!</blockquote><figcaption>Neftalí Navarro</figcaption></figure><figure><blockquote>Son excelente. DJ Seba, lo recomendamos.</blockquote><figcaption>Refrigeración SD</figcaption></figure><figure><blockquote>¡Sebas... lo mejor de lo mejor!</blockquote><figcaption>Lidia Basiluk</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="cierre">
+  <img src="img/multitud.webp" alt="" loading="lazy">
+  <div class="ancho">
+    <h2>Contanos tu idea y armamos la fiesta</h2>
+    <div class="botones"><a class="btn btn-fuerte" href="https://wa.me/5492657295032?text=Hola%20AudioFest%21%20Quiero%20consultar%20por%20un%20evento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-3 .78.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.25-.13-1.460-.72-1.690-.8-.22-.09-.39-.13-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06-1.460-.73-2.420-1.300-3.380-2.950-.26-.44.25-.41.73-1.360.08-.17.04-.31-.02-.44-.06-.12-.55-1.330-.76-1.820-.2-.48-.4-.41-.55-.42h-.47c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.080s.9 2.410 1.020 2.580c.13.16 1.760 2.690 4.270 3.770 1.590.69 2.210.75 3 .63.48-.07 1.470-.6 1.680-1.180.21-.58.21-1.080.14-1.180-.06-.11-.22-.17-.47-.3Z"/></svg>Escribinos por WhatsApp</a><a class="btn btn-linea" href="disponibilidad.html">Ver fechas libres</a></div>
   </div>
 </section>
 </main>
 
-<!-- FOOTER -->
-<footer>
-  <img src="logo-claro.png" alt="AudioFest">
-  <div class="footer-social">
-    <a href="https://www.instagram.com/audiofestvm/" target="_blank" title="Instagram" style="background:radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
-    <a href="https://www.facebook.com/AudioFestVM" target="_blank" title="Facebook" style="background:#1877f2;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.97h-1.513c-1.491 0-1.956.93-1.956 1.874v2.25h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg></a>
-    <a href="https://wa.me/5492657295032" target="_blank" title="WhatsApp" style="background:#25d366;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+<footer class="pie">
+  <div class="ancho">
+    <div>
+      <img src="img/logo.webp" width="109" height="76" alt="AudioFest" loading="lazy">
+      <p>Sonido, iluminación y animación para eventos.<br>Villa Mercedes, San Luis.</p>
+    </div>
+    <nav aria-label="Secciones">
+      <h2>La web</h2>
+      <ul><li><a href="servicios.html">Servicios</a></li><li><a href="eventos.html">Eventos</a></li><li><a href="galeria.html">Galería</a></li><li><a href="videos.html">Videos</a></li><li><a href="testimonios.html">Testimonios</a></li><li><a href="quienes-somos.html">Quiénes somos</a></li><li><a href="disponibilidad.html">Disponibilidad</a></li></ul>
+    </nav>
+    <div>
+      <h2>Contacto</h2>
+      <ul><li><a href="https://wa.me/5492657295032?text=Hola%20AudioFest%21%20Quiero%20consultar%20por%20un%20evento." target="_blank" rel="noopener">WhatsApp 2657 295032</a></li><li><a href="https://www.instagram.com/audiofestvm/" target="_blank" rel="noopener">Instagram @audiofestvm</a></li><li><a href="https://www.facebook.com/AudioFestVM" target="_blank" rel="noopener">Facebook AudioFestVM</a></li></ul>
+    </div>
   </div>
-  <p>&copy; 2026 <span>AudioFest</span> — Audio & Iluminación para Eventos.</p>
 </footer>
 
-<!-- BOTÓN FLOTANTE WHATSAPP -->
-<a href="https://wa.me/5492657295032?text=Hola%20AudioFest!%20Quiero%20consultar%20sobre%20sus%20servicios." target="_blank"
-  style="position:fixed;bottom:1.5rem;right:1.5rem;z-index:999;width:58px;height:58px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.5);text-decoration:none;font-size:1.8rem;transition:transform .3s;"
-  onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
-  💬
-</a>
+<a class="wa" href="https://wa.me/5492657295032?text=Hola%20AudioFest%21%20Quiero%20consultar%20por%20un%20evento." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-3 .78.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.25-.13-1.460-.72-1.690-.8-.22-.09-.39-.13-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06-1.460-.73-2.420-1.300-3.380-2.950-.26-.44.25-.41.73-1.360.08-.17.04-.31-.02-.44-.06-.12-.55-1.330-.76-1.820-.2-.48-.4-.41-.55-.42h-.47c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.080s.9 2.410 1.020 2.580c.13.16 1.760 2.690 4.270 3.770 1.590.69 2.210.75 3 .63.48-.07 1.470-.6 1.680-1.180.21-.58.21-1.080.14-1.180-.06-.11-.22-.17-.47-.3Z"/></svg></a>
 
-<script src="common.js"></script>
-<script src="fiestas.js?v=1"></script>
-<script>
-  // ═══ NOTAS MUSICALES HERO ═══
-  const canvas = document.getElementById('notasCanvas');
-  const ctx = canvas.getContext('2d');
-  const notas = ['♩','♪','♫','♬','🎵','🎶'];
-  let particles = [];
-
-  function resizeCanvas() {
-    canvas.width = canvas.offsetWidth;
-    canvas.height = canvas.offsetHeight;
-  }
-  resizeCanvas();
-  window.addEventListener('resize', resizeCanvas);
-
-  function createParticle() {
-    return {
-      x: Math.random() * canvas.width,
-      y: canvas.height + 20,
-      nota: notas[Math.floor(Math.random() * notas.length)],
-      size: Math.random() * 18 + 10,
-      speedY: Math.random() * 1.5 + 0.5,
-      speedX: (Math.random() - 0.5) * 0.8,
-      opacity: Math.random() * 0.5 + 0.3,
-      rotation: Math.random() * 360,
-      rotSpeed: (Math.random() - 0.5) * 2,
-    };
-  }
-
-  for (let i = 0; i < 18; i++) {
-    const p = createParticle();
-    p.y = Math.random() * canvas.height;
-    particles.push(p);
-  }
-
-  function animateNotas() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    particles.forEach((p, i) => {
-      ctx.save();
-      ctx.globalAlpha = p.opacity;
-      ctx.translate(p.x, p.y);
-      ctx.rotate(p.rotation * Math.PI / 180);
-      ctx.font = `${p.size}px Arial`;
-      ctx.fillStyle = Math.random() > 0.7 ? '#f47c20' : '#ffffff';
-      ctx.fillText(p.nota, 0, 0);
-      ctx.restore();
-      p.y -= p.speedY;
-      p.x += p.speedX;
-      p.rotation += p.rotSpeed;
-      p.opacity -= 0.002;
-      if (p.y < -30 || p.opacity <= 0) {
-        particles[i] = createParticle();
-      }
-    });
-    requestAnimationFrame(animateNotas);
-  }
-  animateNotas();
-
-  // ═══ CONTADOR ANIMADO ═══
-  const counters = document.querySelectorAll('.counter-item [data-target]');
-  let counted = false;
-
-  function animateCounters() {
-    if (counted) return;
-    const section = document.getElementById('contador');
-    if (!section) return;
-    const rect = section.getBoundingClientRect();
-    if (rect.top < window.innerHeight - 100) {
-      counted = true;
-      counters.forEach(counter => {
-        const target = parseInt(counter.getAttribute('data-target'));
-        const suffix = target === 5 ? ' ★' : '+';
-        const duration = 2000;
-        const step = target / (duration / 16);
-        let current = 0;
-        const timer = setInterval(() => {
-          current += step;
-          if (current >= target) {
-            current = target;
-            clearInterval(timer);
-          }
-          counter.textContent = Math.floor(current) + suffix;
-        }, 16);
-      });
-    }
-  }
-
-  window.addEventListener('scroll', animateCounters);
-  animateCounters();
-</script>
+<script src="sitio.js?v=2"></script>
+<script src="agenda.js?v=1"></script>
 </body>
 </html>
